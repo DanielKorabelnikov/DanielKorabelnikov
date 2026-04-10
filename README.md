@@ -33,5 +33,5 @@ Proposer des contenus directement exploitables pour mieux anticiper les risques 
 
 ## Contact
 
-- LinkedIn : [votre lien LinkedIn]
-- Site : [votre site]
+- LinkedIn : https://www.linkedin.com/in/daniel-korabelnikov-924b7330/
+- Site : https://cloix-mendesgil.com/
